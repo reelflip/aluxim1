@@ -1,4 +1,5 @@
 
+
 import type { Product, Service, Industry, Job, Page } from './types';
 import { ShieldCheckIcon, CubeTransparentIcon, CogIcon, FireIcon, MapIcon, EyeIcon, UserGroupIcon, CodeBracketIcon, BriefcaseIcon, GlobeAltIcon, ServerStackIcon, WrenchScrewdriverIcon, AcademicCapIcon, BeakerIcon } from './components/Icons';
 
@@ -21,7 +22,7 @@ export const PRODUCTS: Product[] = [
     icon: FireIcon,
     keyFeatures: ['Early-stage Flame & Smoke Pattern Detection', 'Chemical Spill Identification', 'Instant Mobile & Dashboard Notifications', 'Reduced False Alarms'],
     useCases: ['Industrial Plants', 'Warehouses', 'Parking Structures', 'Chemical Storage Facilities'],
-    imageUrl: 'https://images.unsplash.com/photo-1557095580-6997a38a7c29?q=80&w=1932&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1629034291863-5731006e23f0?q=80&w=2070&auto=format&fit=crop',
   },
   {
     id: 'edge-guard',
