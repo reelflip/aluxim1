@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import type { Page } from './types';
 import Header from './components/Header';
@@ -40,7 +39,7 @@ const App: React.FC = () => {
   };
 
   return (
-    <div className="flex flex-col min-h-screen bg-brand-dark">
+    <div className="flex flex-col min-h-screen bg-slate-50">
       <Header currentPage={currentPage} onNavigate={setCurrentPage} />
       <main className="flex-grow">
         {renderPage()}

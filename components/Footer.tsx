@@ -9,43 +9,43 @@ interface FooterProps {
 
 const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
   return (
-    <footer className="bg-gray-900/50 border-t border-brand-secondary/20 mt-16">
+    <footer className="bg-dark text-slate-300 mt-16">
       <div className="container mx-auto px-6 py-12">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-1">
              <div className="flex items-center space-x-2 cursor-pointer" onClick={() => onNavigate('Home')}>
-                <CubeTransparentIcon className="h-8 w-8 text-brand-accent" />
-                <span className="text-2xl font-bold text-white">Aluxim<span className="text-brand-accent">AI</span></span>
+                <CubeTransparentIcon className="h-8 w-8 text-primary" />
+                <span className="text-2xl font-bold font-display text-light">Aluxim<span className="text-primary">AI</span></span>
             </div>
-            <p className="mt-4 text-sm text-gray-400">Pioneering a safer tomorrow with AI-powered hazard detection.</p>
+            <p className="mt-4 text-sm text-slate-400">Pioneering a safer tomorrow with AI-powered hazard detection.</p>
           </div>
           <div>
-            <h3 className="text-white font-semibold tracking-wide">Quick Links</h3>
+            <h3 className="text-light font-semibold font-display tracking-wide">Quick Links</h3>
             <ul className="mt-4 space-y-2">
               {NAV_LINKS.slice(0, 4).map(link => (
                  <li key={link}>
-                    <button onClick={() => onNavigate(link)} className="text-gray-400 hover:text-brand-accent transition-colors duration-200">{link}</button>
+                    <button onClick={() => onNavigate(link)} className="text-slate-300 hover:text-primary transition-colors duration-200">{link}</button>
                  </li>
               ))}
             </ul>
           </div>
            <div>
-            <h3 className="text-white font-semibold tracking-wide">Company</h3>
+            <h3 className="text-light font-semibold font-display tracking-wide">Company</h3>
             <ul className="mt-4 space-y-2">
                {NAV_LINKS.slice(4).map(link => (
                  <li key={link}>
-                    <button onClick={() => onNavigate(link)} className="text-gray-400 hover:text-brand-accent transition-colors duration-200">{link}</button>
+                    <button onClick={() => onNavigate(link)} className="text-slate-300 hover:text-primary transition-colors duration-200">{link}</button>
                  </li>
               ))}
             </ul>
           </div>
            <div>
-            <h3 className="text-white font-semibold tracking-wide">Connect</h3>
-            <p className="mt-4 text-gray-400">Aluxim.mail@gmail.com</p>
-            <p className="text-gray-400">+91 9226030588</p>
+            <h3 className="text-light font-semibold font-display tracking-wide">Connect</h3>
+            <p className="mt-4 text-slate-300">Aluxim.mail@gmail.com</p>
+            <p className="text-slate-300">+91 9226030588</p>
           </div>
         </div>
-        <div className="mt-12 border-t border-brand-secondary/20 pt-8 text-center text-gray-500">
+        <div className="mt-12 border-t border-slate-700 pt-8 text-center text-slate-400">
           <p>&copy; {new Date().getFullYear()} Aluxim AI Labs, Inc. All rights reserved.</p>
         </div>
       </div>

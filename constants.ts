@@ -22,7 +22,7 @@ export const PRODUCTS: Product[] = [
     icon: FireIcon,
     keyFeatures: ['Early-stage Flame & Smoke Pattern Detection', 'Chemical Spill Identification', 'Instant Mobile & Dashboard Notifications', 'Reduced False Alarms'],
     useCases: ['Industrial Plants', 'Warehouses', 'Parking Structures', 'Chemical Storage Facilities'],
-    imageUrl: 'https://images.unsplash.com/photo-1629034291863-5731006e23f0?q=80&w=2070&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1561642443-1b9c93d5c534?q=80&w=2070&auto=format&fit=crop',
   },
   {
     id: 'edge-guard',
