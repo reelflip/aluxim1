@@ -1,6 +1,6 @@
 import React from 'react';
 import type { Page } from '../types';
-import { CubeTransparentIcon } from './Icons';
+import { CubeTransparentIcon, LinkedInIcon } from './Icons';
 import { NAV_LINKS } from '../constants';
 
 interface FooterProps {
@@ -43,6 +43,17 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
             <h3 className="text-light font-semibold font-display tracking-wide">Connect</h3>
             <p className="mt-4 text-slate-300">Aluxim.mail@gmail.com</p>
             <p className="text-slate-300">+91 9226030588</p>
+            <div className="mt-4 flex space-x-4">
+              <a 
+                href="https://www.linkedin.com/company/aluximpvtltd" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                aria-label="Aluxim AI Labs on LinkedIn"
+                className="text-slate-300 hover:text-primary transition-colors duration-200"
+              >
+                <LinkedInIcon className="w-6 h-6" />
+              </a>
+            </div>
           </div>
         </div>
         <div className="mt-12 border-t border-slate-700 pt-8 text-center text-slate-400">
