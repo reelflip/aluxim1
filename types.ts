@@ -34,6 +34,8 @@ export interface Job {
   location: string;
   type: string;
   description: string;
+  responsibilities: string[];
+  qualifications: string[];
 }
 
 export type Page = 'Home' | 'Products' | 'Services' | 'Industries' | 'About' | 'Careers' | 'Contact';

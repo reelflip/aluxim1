@@ -1,4 +1,5 @@
 
+
 import React from 'react';
 
 export const ShieldCheckIcon = (props: React.ComponentProps<'svg'>) => (
@@ -83,3 +84,8 @@ export const BeakerIcon = (props: React.ComponentProps<'svg'>) => (
     </svg>
 );
 
+export const ChevronDownIcon = (props: React.ComponentProps<'svg'>) => (
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" {...props}>
+    <path strokeLinecap="round" strokeLinejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+  </svg>
+);

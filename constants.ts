@@ -1,5 +1,6 @@
 
 
+
 import type { Product, Service, Industry, Job, Page } from './types';
 import { ShieldCheckIcon, CubeTransparentIcon, CogIcon, FireIcon, MapIcon, EyeIcon, UserGroupIcon, CodeBracketIcon, BriefcaseIcon, GlobeAltIcon, ServerStackIcon, WrenchScrewdriverIcon, AcademicCapIcon, BeakerIcon } from './components/Icons';
 
@@ -126,20 +127,62 @@ export const JOBS: Job[] = [
     title: 'Senior AI/ML Engineer',
     location: 'Remote',
     type: 'Full-time',
-    description: 'Design, develop, and deploy cutting-edge computer vision models for our hazard detection platform. Strong experience with Python, TensorFlow/PyTorch, and cloud environments required.'
+    description: 'Design, develop, and deploy cutting-edge computer vision models for our hazard detection platform.',
+    responsibilities: [
+      'Architect and implement robust, scalable machine learning models for real-time video analysis.',
+      'Collaborate with software engineers to integrate AI models into our production systems.',
+      'Optimize models for performance on both cloud and edge devices.',
+      'Stay up-to-date with the latest advancements in computer vision and deep learning.',
+      'Conduct experiments and analysis to improve model accuracy and efficiency.'
+    ],
+    qualifications: [
+      '5+ years of experience in a similar role.',
+      'Master’s or Ph.D. in Computer Science, AI, or a related field.',
+      'Expert proficiency in Python and deep learning frameworks (TensorFlow, PyTorch).',
+      'Experience with MLOps practices and tools (e.g., Docker, Kubernetes, MLflow).',
+      'Proven track record of deploying machine learning models into production environments.'
+    ]
   },
   {
     id: 'frontend-dev',
     title: 'React Frontend Developer',
     location: 'Pune, India',
     type: 'Full-time',
-    description: 'Build intuitive and responsive user interfaces for our AI monitoring dashboards. Proficiency in React, TypeScript, and data visualization libraries is essential.'
+    description: 'Build intuitive and responsive user interfaces for our AI monitoring dashboards.',
+    responsibilities: [
+      'Develop and maintain user-facing features using React.js and TypeScript.',
+      'Build reusable components and front-end libraries for future use.',
+      'Translate designs and wireframes into high-quality, responsive code.',
+      'Optimize components for maximum performance across a vast array of web-capable devices and browsers.',
+      'Collaborate with backend developers to integrate APIs and services.'
+    ],
+    qualifications: [
+      '3+ years of professional experience with React and TypeScript.',
+      'Strong proficiency in JavaScript, CSS, and HTML.',
+      'Experience with modern front-end build pipelines and tools (e.g., Vite, Webpack).',
+      'Familiarity with data visualization libraries like D3.js or Chart.js.',
+      'A keen eye for design and user experience.'
+    ]
   },
   {
     id: 'sales-director',
     title: 'Sales Director, Industrial Sector',
     location: 'Pune, India',
     type: 'Full-time',
-    description: 'Lead our sales efforts in the industrial and manufacturing sectors. Proven track record in B2B technology sales and a deep understanding of industrial safety needs.'
+    description: 'Lead our sales efforts in the industrial and manufacturing sectors. Proven track record in B2B technology sales and a deep understanding of industrial safety needs.',
+    responsibilities: [
+      'Develop and execute a strategic sales plan to expand our customer base in the industrial sector.',
+      'Build and maintain strong, long-lasting customer relationships.',
+      'Lead and mentor a team of sales representatives.',
+      'Partner with marketing to identify new opportunities and create effective sales campaigns.',
+      'Provide accurate sales forecasts and reports to the executive team.'
+    ],
+    qualifications: [
+      '10+ years of experience in B2B technology sales, with at least 5 years in a leadership role.',
+      'Demonstrated ability to meet and exceed sales targets.',
+      'Deep understanding of the industrial and manufacturing sectors.',
+      'Excellent communication, negotiation, and presentation skills.',
+      'Bachelor’s degree in Business, Marketing, or a related field.'
+    ]
   }
 ];
