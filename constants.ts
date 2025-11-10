@@ -1,5 +1,4 @@
 
-
 import type { Product, Service, Industry, Job, Page } from './types';
 import { ShieldCheckIcon, CubeTransparentIcon, CogIcon, FireIcon, MapIcon, EyeIcon, UserGroupIcon, CodeBracketIcon, BriefcaseIcon, GlobeAltIcon, ServerStackIcon, WrenchScrewdriverIcon, AcademicCapIcon, BeakerIcon } from './components/Icons';
 
@@ -8,12 +7,30 @@ export const NAV_LINKS: Page[] = ['Home', 'Products', 'Services', 'Industries', 
 export const PRODUCTS: Product[] = [
   {
     id: 'worker-safety',
-    title: 'Worker Safety Monitoring AI',
-    description: 'Monitor worker posture, PPE compliance, and fatigue levels in real-time to prevent accidents before they happen.',
+    title: 'SafetyVision – Worker Safety AI',
+    description: 'Ensure PPE compliance, monitor unsafe actions and worker posture, and track restricted area violations to maintain workplace safety.',
     icon: ShieldCheckIcon,
     keyFeatures: ['Real-time PPE Detection (helmets, vests, gloves)', 'Unsafe Posture Tracking (lifting, bending)', 'Fatigue & Drowsiness Alerts', 'Restricted Zone Monitoring'],
     useCases: ['Construction Sites', 'Manufacturing Plants', 'Warehouses', 'Energy Sector'],
-    imageUrl: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=2070&auto=format&fit=crop',
+  },
+  {
+    id: 'fire-smoke',
+    title: 'HazardAI – Smart Fire & Smoke Detection',
+    description: 'Automatically detect fires, smoke, spills, chemical leaks, and other hazardous conditions using AI-powered visual intelligence for rapid response.',
+    icon: FireIcon,
+    keyFeatures: ['Early-stage Flame & Smoke Pattern Detection', 'Chemical Spill Identification', 'Instant Mobile & Dashboard Notifications', 'Reduced False Alarms'],
+    useCases: ['Industrial Plants', 'Warehouses', 'Parking Structures', 'Chemical Storage Facilities'],
+    imageUrl: 'https://images.unsplash.com/photo-1557095580-6997a38a7c29?q=80&w=1932&auto=format&fit=crop',
+  },
+  {
+    id: 'edge-guard',
+    title: 'EdgeGuard – AI for Edge Devices',
+    description: 'Deploy advanced safety analytics on embedded platforms for low-latency, on-site hazard detection without cloud dependency.',
+    icon: ServerStackIcon,
+    keyFeatures: ['Low-latency On-device Processing', 'Offline Functionality', 'Secure & Private Data Handling', 'Optimized for Low-power Hardware'],
+    useCases: ['Remote Industrial Sites', 'In-Vehicle Monitoring', 'Locations with limited connectivity', 'Real-time critical applications'],
+    imageUrl: 'https://images.unsplash.com/photo-1614036322891-739050a7f16d?q=80&w=2070&auto=format&fit=crop',
   },
   {
     id: 'equipment-fault',
@@ -22,16 +39,7 @@ export const PRODUCTS: Product[] = [
     icon: CogIcon,
     keyFeatures: ['Thermal Anomaly Detection', 'Spark & Smoke Identification', 'Unusual Vibration Analysis', 'Integration with IoT Sensors'],
     useCases: ['Factories', 'Power Plants', 'Heavy Machinery Operations', 'Assembly Lines'],
-    imageUrl: 'https://images.unsplash.com/photo-1678846395128-1b3a3d5e975a?q=80&w=2070&auto=format&fit=crop',
-  },
-  {
-    id: 'fire-smoke',
-    title: 'Smart Fire & Smoke Detection',
-    description: 'Advanced, real-time detection of fire, smoke, and chemical hazards for rapid response and mitigation.',
-    icon: FireIcon,
-    keyFeatures: ['Early-stage Flame & Smoke Pattern Detection', 'Chemical Spill Identification', 'Instant Mobile & Dashboard Notifications', 'Reduced False Alarms'],
-    useCases: ['Industrial Plants', 'Warehouses', 'Parking Structures', 'Chemical Storage Facilities'],
-    imageUrl: 'https://images.unsplash.com/photo-1604021204689-53e090a93463?q=80&w=1974&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1580982327341-9cd048797f5a?q=80&w=2070&auto=format&fit=crop',
   },
   {
     id: 'traffic-hazard',
@@ -40,16 +48,7 @@ export const PRODUCTS: Product[] = [
     icon: MapIcon,
     keyFeatures: ['Collision Prediction', 'Pedestrian Safety Monitoring', 'Traffic Rule Violation Detection', 'Vehicle Speed Tracking'],
     useCases: ['Smart Cities', 'Industrial Transport Zones', 'Logistics Hubs', 'Parking Lots'],
-    imageUrl: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=1964&auto=format&fit=crop',
-  },
-  {
-    id: 'environmental-hazard',
-    title: 'Environmental Hazard Monitoring',
-    description: 'Automatically detect unsafe environmental conditions such as poor air quality or flooding in critical areas.',
-    icon: GlobeAltIcon,
-    keyFeatures: ['Air Quality Analysis (dust, smoke, gases)', 'Flood & Water Leakage Detection', 'Noise Level Monitoring', 'Temperature Anomaly Alerts'],
-    useCases: ['Urban Monitoring', 'Construction Sites', 'Factories', 'Mining Operations'],
-    imageUrl: 'https://images.unsplash.com/photo-1580823675433-3507d9a111a3?q=80&w=1932&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1520699912595-65135a165b30?q=80&w=2070&auto=format&fit=crop',
   },
   {
     id: 'intrusion-security',
@@ -58,7 +57,7 @@ export const PRODUCTS: Product[] = [
     icon: EyeIcon,
     keyFeatures: ['Intruder Detection & Tracking', 'Restricted Area Entry Alerts', 'Perimeter Breach Detection', 'Integration with CCTV & Alarms'],
     useCases: ['Warehouses', 'Data Centers', 'Factories', 'Construction Sites after hours'],
-    imageUrl: 'https://images.unsplash.com/photo-1585028435735-be1870f75741?q=80&w=2070&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1526498460520-4c246339dccb?q=80&w=2070&auto=format&fit=crop',
   },
 ];
 
@@ -71,7 +70,7 @@ export const SERVICES: Service[] = [
   },
   {
     id: 'custom-model',
-    title: 'Custom AI Model Development',
+    title: 'VisionIQ – Custom AI Model Development',
     description: 'Have a unique challenge? Our data scientists and ML engineers can develop custom AI vision models tailored to your specific operational needs and environmental conditions.',
     icon: BeakerIcon
   },
@@ -102,20 +101,20 @@ export const INDUSTRIES: Industry[] = [
     name: 'Construction',
     description: 'From PPE compliance to perimeter security and environmental monitoring, our AI solutions provide comprehensive safety oversight for dynamic construction environments.',
     imageUrl: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop',
-    relatedProducts: ['Worker Safety Monitoring AI', 'Environmental Hazard Monitoring', 'Intrusion & Security AI']
+    relatedProducts: ['Worker Safety Monitoring AI', 'Intrusion & Security AI']
   },
   {
     id: 'smart-cities',
     name: 'Smart Cities & Transportation',
     description: 'Improve public safety and traffic flow with intelligent monitoring of intersections, public spaces, and transport hubs. Detect hazards in real-time to create safer, more efficient urban environments.',
-    imageUrl: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?q=80&w=2070&auto=format&fit=crop',
-    relatedProducts: ['Traffic & Vehicle Hazard Detection', 'Smart Fire & Smoke Detection', 'Environmental Hazard Monitoring']
+    imageUrl: 'https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?q=80&w=2070&auto=format&fit=crop',
+    relatedProducts: ['Traffic & Vehicle Hazard Detection', 'Smart Fire & Smoke Detection']
   },
   {
     id: 'logistics',
     name: 'Warehousing & Logistics',
     description: 'Optimize safety and security in your warehouses and logistics hubs. Monitor for unsafe actions, prevent vehicle collisions, and detect unauthorized access to keep your operations running smoothly.',
-    imageUrl: 'https://images.unsplash.com/photo-1565610222536-ef125c59da2e?q=80&w=2070&auto=format&fit=crop',
+    imageUrl: 'https://images.unsplash.com/photo-1586528116311-069242114a79?q=80&w=2070&auto=format&fit=crop',
     relatedProducts: ['Worker Safety Monitoring AI', 'Traffic & Vehicle Hazard Detection', 'Intrusion & Security AI']
   }
 ];
@@ -131,14 +130,14 @@ export const JOBS: Job[] = [
   {
     id: 'frontend-dev',
     title: 'React Frontend Developer',
-    location: 'New York, NY',
+    location: 'Pune, India',
     type: 'Full-time',
     description: 'Build intuitive and responsive user interfaces for our AI monitoring dashboards. Proficiency in React, TypeScript, and data visualization libraries is essential.'
   },
   {
     id: 'sales-director',
     title: 'Sales Director, Industrial Sector',
-    location: 'Houston, TX',
+    location: 'Pune, India',
     type: 'Full-time',
     description: 'Lead our sales efforts in the industrial and manufacturing sectors. Proven track record in B2B technology sales and a deep understanding of industrial safety needs.'
   }

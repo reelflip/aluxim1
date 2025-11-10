@@ -1,4 +1,3 @@
-
 import React from 'react';
 import type { Page } from '../types';
 import { CubeTransparentIcon } from './Icons';
@@ -42,8 +41,8 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
           </div>
            <div>
             <h3 className="text-white font-semibold tracking-wide">Connect</h3>
-            <p className="mt-4 text-gray-400">info@aluxim.ai</p>
-            <p className="text-gray-400">+1 (555) 123-4567</p>
+            <p className="mt-4 text-gray-400">Aluxim.mail@gmail.com</p>
+            <p className="text-gray-400">+91 9226030588</p>
           </div>
         </div>
         <div className="mt-12 border-t border-brand-secondary/20 pt-8 text-center text-gray-500">
