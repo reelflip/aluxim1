@@ -9,10 +9,14 @@ import IndustriesPage from './pages/IndustriesPage';
 import AboutPage from './pages/AboutPage';
 import CareersPage from './pages/CareersPage';
 import ContactPage from './pages/ContactPage';
+import BlogPage from './pages/BlogPage';
+import BlogPostPage from './pages/BlogPostPage';
+import { BLOG_POSTS } from './constants';
 import LoadingSpinner from './components/LoadingSpinner';
 
 const App: React.FC = () => {
   const [currentPage, setCurrentPage] = useState<Page>('Home');
+  const [selectedPostId, setSelectedPostId] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState<boolean>(false);
 
   useEffect(() => {
@@ -22,21 +26,47 @@ const App: React.FC = () => {
 
   const handleNavigate = (page: Page) => {
     // Don't reload if it's the same page, just scroll to top smoothly.
-    if (page === currentPage) {
+    if (page === currentPage && !selectedPostId) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
     }
 
     setIsLoading(true);
-    // Simulate a network delay for a better perceived performance on page transitions
     setTimeout(() => {
       setCurrentPage(page);
+      setSelectedPostId(null); // Reset post selection when changing main page
       window.scrollTo(0, 0);
       setIsLoading(false);
     }, 300);
   };
+
+  const handleSelectPost = (postId: string) => {
+    setIsLoading(true);
+    setTimeout(() => {
+        setSelectedPostId(postId);
+        window.scrollTo(0, 0);
+        setIsLoading(false);
+    }, 300);
+  };
+
+  const handleBackToBlog = () => {
+     setIsLoading(true);
+    setTimeout(() => {
+        setSelectedPostId(null);
+        window.scrollTo(0, 0);
+        setIsLoading(false);
+    }, 300);
+  };
   
   const renderPage = () => {
+    if (currentPage === 'Blog') {
+      if (selectedPostId) {
+        const post = BLOG_POSTS.find(p => p.id === selectedPostId);
+        return post ? <BlogPostPage post={post} onBack={handleBackToBlog} /> : <BlogPage onSelectPost={handleSelectPost} />;
+      }
+      return <BlogPage onSelectPost={handleSelectPost} />;
+    }
+
     switch (currentPage) {
       case 'Home':
         return <HomePage onNavigate={handleNavigate} />;

@@ -38,4 +38,12 @@ export interface Job {
   qualifications: string[];
 }
 
-export type Page = 'Home' | 'Products' | 'Services' | 'Industries' | 'About' | 'Careers' | 'Contact';
+export interface BlogPost {
+  id: string;
+  title: string;
+  description: string;
+  imageUrl: string;
+  content: { type: 'heading' | 'paragraph'; text: string }[];
+}
+
+export type Page = 'Home' | 'Products' | 'Services' | 'Industries' | 'About' | 'Careers' | 'Contact' | 'Blog';
